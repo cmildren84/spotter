@@ -1,0 +1,13 @@
+InBody Result Sheet
+=========================================
+
+Name:                    Hugo B
+Scan date:               2026-06-28
+
+-----------------------------------------
+Weight:                  189.2 lb
+Body fat:                24.8 %
+Skeletal muscle mass:    74.1 lb
+Basal metabolic rate:    1,764 kcal
+InBody score:            71 / 100
+-----------------------------------------

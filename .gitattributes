@@ -1,0 +1,16 @@
+# Spotter is plain markdown read by AI agents on Windows, macOS, and Linux alike.
+# Normalize everything to LF so a Coach on Windows and a Coach on macOS have
+# byte-identical workspaces — the acceptance scenarios compare checksums.
+* text=auto eol=lf
+
+# Better diff hunk headers when reviewing contract and record changes.
+*.md diff=markdown
+
+# The product *is* its markdown. Without this, GitHub reports no language at all,
+# because prose files are excluded from language statistics by default.
+*.md linguist-detectable=true
+
+# Coach-facing docs are documentation; the contracts and records are the product.
+docs/** linguist-documentation
+README.md linguist-documentation
+CHANGELOG.md linguist-documentation
